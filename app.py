@@ -15,7 +15,7 @@ nltk.download("omw-1.4")
 # -----------------------------
 # Load Model and Vectorizer
 # -----------------------------
-BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 MODEL_DIR = os.path.join(BASE_DIR, "models")
 
 model = joblib.load(os.path.join(MODEL_DIR, "phishing_random_forest.pkl"))
